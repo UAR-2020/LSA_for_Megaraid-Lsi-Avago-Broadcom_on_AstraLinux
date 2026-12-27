@@ -28,4 +28,4 @@ https://github.com/UAR-2020/LSA_for_Megaraid-Lsi-Avago-Broadcom_on_AstraLinux/di
 LSI MegaRaid 92XX is not supported (see the Manuals) / LSI MegaRAID 92XX не поддерживается (см. [Документацию])
 
 https://github.com/UAR-2020/itv-tools
-My New repo about Ready Easy Local AI on AstraLinux - see you! 
+My New repo - see you! 
